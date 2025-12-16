@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+python-dateutil
+
+mlflow
+pytest
+
+fastapi
+uvicorn[standard]
+
+joblib
+pydantic
+flake8

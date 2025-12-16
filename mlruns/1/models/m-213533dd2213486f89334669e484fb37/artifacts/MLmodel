@@ -1,0 +1,22 @@
+artifact_path: /Users/m4/Documents/AI mastery/credit-risk-model/mlruns/1/models/m-213533dd2213486f89334669e484fb37/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.7.0
+model_id: m-213533dd2213486f89334669e484fb37
+model_size_bytes: 4763
+model_uuid: m-213533dd2213486f89334669e484fb37
+prompts: null
+run_id: 95ef882ab1574b8499102ac67c609674
+utc_time_created: '2025-12-16 18:56:39.585191'
